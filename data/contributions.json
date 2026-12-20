@@ -1,17 +1,17 @@
 {
   "username": "idleCyrex",
-  "generated_at": "2026-12-19T12:16:54Z",
+  "generated_at": "2026-12-20T12:25:29Z",
   "range": {
-    "start": "2025-12-14",
-    "end": "2026-12-19"
+    "start": "2025-12-21",
+    "end": "2026-12-20"
   },
-  "total_contributions": 1089,
-  "active_days": 203,
+  "total_contributions": 1088,
+  "active_days": 201,
   "avg_per_active_day": 5.4,
   "current_streak": {
-    "length": 4,
+    "length": 5,
     "start": "2026-12-15",
-    "end": "2026-12-18"
+    "end": "2026-12-19"
   },
   "longest_streak": {
     "length": 56,
@@ -23,41 +23,6 @@
     "count": 48
   },
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-15",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-12-16",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-17",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-18",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2025-12-19",
-      "count": 4,
-      "level": 1
-    },
-    {
-      "date": "2025-12-20",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-21",
       "count": 2,
@@ -1875,6 +1840,11 @@
     },
     {
       "date": "2026-12-19",
+      "count": 7,
+      "level": 1
+    },
+    {
+      "date": "2026-12-20",
       "count": 0,
       "level": 0
     }
